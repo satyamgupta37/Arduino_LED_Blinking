@@ -33,5 +33,5 @@ void loop() {
 ## Conclusion
 This project helped me understand the basics of Arduino programming and LED control.
 
-##Author
+## Author
 Satyam Gupta
